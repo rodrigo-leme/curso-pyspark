@@ -1,0 +1,11 @@
+id_produto,nome_produto,categoria,preco
+1,Notebook Gamer,Eletrônicos,4500.0
+2,Mouse Sem Fio,Eletrônicos,89.9
+3,Teclado Mecânico,Eletrônicos,350.0
+4,Cadeira Ergonômica,Móveis,1200.0
+5,Mesa para Escritório,Móveis,800.0
+6,"Monitor 27""",Eletrônicos,1500.0
+7,Luminária LED,Decoração,120.0
+8,Headset,Eletrônicos,280.0
+9,Suporte de Notebook,Acessórios,95.0
+10,Webcam Full HD,Eletrônicos,220.0

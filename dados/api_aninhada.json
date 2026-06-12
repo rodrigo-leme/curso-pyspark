@@ -1,0 +1,10 @@
+{"id_usuario": 1, "perfil": {"nome": "Ana", "cidade": "Curitiba"}, "compras": [{"produto": "Webcam Full HD", "valor": 350.0}, {"produto": "Mesa para Escritório", "valor": 1500.0}, {"produto": "Webcam Full HD", "valor": 1200.0}], "tags": ["promo", "vip"]}
+{"id_usuario": 2, "perfil": {"nome": "Bruno", "cidade": "Curitiba"}, "compras": [{"produto": "Mesa para Escritório", "valor": 280.0}, {"produto": "Webcam Full HD", "valor": 1200.0}], "tags": ["fiel", "novo"]}
+{"id_usuario": 3, "perfil": {"nome": "Carla", "cidade": "Curitiba"}, "compras": [{"produto": "Mouse Sem Fio", "valor": 220.0}, {"produto": "Cadeira Ergonômica", "valor": 220.0}], "tags": ["vip"]}
+{"id_usuario": 4, "perfil": {"nome": "Daniel", "cidade": "Porto Alegre"}, "compras": [{"produto": "Cadeira Ergonômica", "valor": 280.0}, {"produto": "Mesa para Escritório", "valor": 89.9}], "tags": ["fiel", "vip"]}
+{"id_usuario": 5, "perfil": {"nome": "Elisa", "cidade": "Porto Alegre"}, "compras": [{"produto": "Cadeira Ergonômica", "valor": 800.0}, {"produto": "Teclado Mecânico", "valor": 120.0}], "tags": ["vip", "novo"]}
+{"id_usuario": 6, "perfil": {"nome": "Fábio", "cidade": "Recife"}, "compras": [{"produto": "Webcam Full HD", "valor": 120.0}, {"produto": "Suporte de Notebook", "valor": 95.0}], "tags": ["vip", "novo"]}
+{"id_usuario": 7, "perfil": {"nome": "Gabriela", "cidade": "Porto Alegre"}, "compras": [{"produto": "Webcam Full HD", "valor": 89.9}, {"produto": "Mouse Sem Fio", "valor": 1200.0}, {"produto": "Monitor 27\"", "valor": 350.0}], "tags": ["fiel"]}
+{"id_usuario": 8, "perfil": {"nome": "Hugo", "cidade": "Belo Horizonte"}, "compras": [{"produto": "Mouse Sem Fio", "valor": 4500.0}, {"produto": "Mouse Sem Fio", "valor": 800.0}], "tags": ["novo"]}
+{"id_usuario": 9, "perfil": {"nome": "Iara", "cidade": "Curitiba"}, "compras": [{"produto": "Luminária LED", "valor": 280.0}, {"produto": "Webcam Full HD", "valor": 95.0}], "tags": ["promo"]}
+{"id_usuario": 10, "perfil": {"nome": "João", "cidade": "São Paulo"}, "compras": [{"produto": "Mouse Sem Fio", "valor": 800.0}, {"produto": "Luminária LED", "valor": 89.9}], "tags": ["novo"]}

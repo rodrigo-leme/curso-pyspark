@@ -1,0 +1,21 @@
+id_cliente,nome,cidade,estado,data_cadastro
+1,Ana Souza,Porto Alegre,RS,2022-01-24
+2,Bruno Lima,Belo Horizonte,MG,2022-04-05
+3,Carla Dias,Porto Alegre,RS,2022-11-24
+4,Daniel Rocha,Recife,PE,2022-10-14
+5,Elisa Prado,São Paulo,SP,2022-02-07
+6,Fábio Nunes,Rio de Janeiro,RJ,2024-10-01
+7,Gabriela Reis,Recife,PE,2022-12-21
+8,Hugo Castro,Porto Alegre,RS,2024-07-08
+9,Iara Melo,Curitiba,PR,2024-05-26
+10,João Pedro,São Paulo,SP,2022-12-14
+11,Karen Alves,Belo Horizonte,MG,2023-03-07
+12,Lucas Mota,Belo Horizonte,MG,2022-02-13
+13,Marina Luz,São Paulo,SP,2023-06-20
+14,Nelson Brito,Belo Horizonte,MG,2022-12-15
+15,Olívia Ramos,Recife,PE,2022-07-03
+16,Paulo Vieira,Recife,PE,2023-11-20
+17,Quésia Dantas,Belo Horizonte,MG,2024-04-23
+18,Rafael Pinto,São Paulo,SP,2022-11-08
+19,Sofia Telles,Belo Horizonte,MG,2022-04-28
+20,Tiago Costa,São Paulo,SP,2023-05-15
